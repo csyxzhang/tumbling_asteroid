@@ -15,10 +15,10 @@ This repository provides the **synthetic photometry calculation code** for tumbl
 ```text
 .
 ├── libtumbling_asteroid_photometry.so   # Precompiled C shared library (core dynamics & photometry engine)
-├── asteroid_photometry_demo.ipynb       # Jupyter Notebook for single-epoch brightness & lightcurve plotting
+├── tumbling_asteroid.ipynb       # Jupyter Notebook for single-epoch brightness & lightcurve plotting
 ├── videos/                              # OpenGL-rendered 3D tumbling motion animations
-│   ├── SAM_demo.mp4                     # Short-Axis Mode (SAM) 3D visualization
-│   └── LAM_demo.mp4                     # Long-Axis Mode (LAM) 3D visualization
+│   ├── SAM.mkv                     # Short-Axis Mode (SAM) 3D visualization
+│   └── LAM.mkv                     # Long-Axis Mode (LAM) 3D visualization
 ├── case3/                               # Case 3 (2012 TC4) observational data & inversion logs
 │   ├── 2012TC4_2017_4.txt               # 2017 lightcurve dataset (3,173 data points, 4 segments)
 │   └── de_fit.log                       # Full execution log of parallel jSO-SHADE + Nelder-Mead polishing
@@ -102,8 +102,8 @@ fig, times_arr, brt_arr = synthesize_and_plot_lightcurve(
 
 The `videos/` directory contains companion 3D animations rendered with **OpenGL**, illustrating the complex attitude evolution and spin-axis dynamics of an asymmetric triaxial tumbling asteroid in inertial space:
 
-- **SAM (`SAM_demo.mp4`)**: Demonstrates Short-Axis Mode tumbling with coupled precession and nutation around the shortest principal axis.
-- **LAM (`LAM_demo.mp4`)**: Demonstrates Long-Axis Mode tumbling with coupled precession and rotation around the longest principal axis.
+- **SAM (`SAM.mkv`)**: Demonstrates Short-Axis Mode tumbling with coupled precession and nutation around the shortest principal axis.
+- **LAM (`LAM.mkv`)**: Demonstrates Long-Axis Mode tumbling with coupled precession and rotation around the longest principal axis.
 
 ---
 
